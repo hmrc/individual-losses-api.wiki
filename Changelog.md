@@ -1,3 +1,20 @@
-## day month 2019
-**:book: template** `v1.0` `Documentation`
-  * Endpoint name
+## 4 July 2019 :us: 
+**🎉 Released 3 endpoints to Sandbox** `v1.0` `Testable in Sandbox`
+  * Create a Brought Forward Loss
+  * Amend a Brought Forward Loss
+  * Delete a Brought Forward Loss
+
+## June 2019 
+
+** :book: Published early Documentation for Losses endpoints `v1.0` 
+  * Create a Brought Forward Loss
+  * Amend a Brought Forward Loss
+  * Delete a Brought Forward 
+  * Retrieve a Brought Forward Loss
+  * List all Brought Forward Losses
+  
+  * Create a Loss Claim
+  * Amend a Loss Claim
+  * Delete a Loss Claim
+  * Retrieve a Loss Claim
+  * List all Loss Claims
