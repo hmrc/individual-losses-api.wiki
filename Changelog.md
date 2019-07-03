@@ -11,8 +11,7 @@
   * Amend a Brought Forward Loss
   * Delete a Brought Forward 
   * Retrieve a Brought Forward Loss
-  * List all Brought Forward Losses
-  
+  * List all Brought Forward Losses  
   * Create a Loss Claim
   * Amend a Loss Claim
   * Delete a Loss Claim
