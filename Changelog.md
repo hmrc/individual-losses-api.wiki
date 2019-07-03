@@ -6,7 +6,7 @@
 
 ## June 2019 
 
-** :book: Published early Documentation for Losses endpoints `v1.0` 
+**:book: Published early Documentation for Losses endpoints** `v1.0` 
   * Create a Brought Forward Loss
   * Amend a Brought Forward Loss
   * Delete a Brought Forward 
