@@ -1,3 +1,7 @@
+## 9 July 2019
+**🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
+  * Retrieve a Brought Forward Loss
+
 ## 4 July 2019 :us: 
 **🎉 Released 3 endpoints to Sandbox** `v1.0` `Testable in Sandbox`
   * Create a Brought Forward Loss
