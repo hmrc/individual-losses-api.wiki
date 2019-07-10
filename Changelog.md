@@ -1,6 +1,6 @@
 ## 10 July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
-  * List Brought Forward Losses
+  * List All Brought Forward Losses
 
 ## 9 July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
