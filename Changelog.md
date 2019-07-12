@@ -1,12 +1,16 @@
-## 10 July 2019
+## 12th July 2019
+**🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
+  * Create a Loss Claim
+
+## 10th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * List All Brought Forward Losses
 
-## 9 July 2019
+## 9th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Retrieve a Brought Forward Loss
 
-## 4 July 2019 :us: 
+## 4th July 2019 :us: 
 **🎉 Released 3 endpoints to Sandbox** `v1.0` `Testable in Sandbox`
   * Create a Brought Forward Loss
   * Amend a Brought Forward Loss
