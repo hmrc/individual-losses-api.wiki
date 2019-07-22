@@ -1,3 +1,7 @@
+## 22nd July 2019
+**🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
+  * Delete a Loss Claim
+
 ## 16th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Retrieve a Loss Claim
