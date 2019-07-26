@@ -1,3 +1,9 @@
+## 26th July 2019
+**🎣 Alignment - Create a Brought Forward Loss ** `v1.0` `Testable in Sandbox`
+  * Increased minimum tax year to 2018-19, change is reflected in documentation.
+
+## 
+
 ## 22nd July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Delete a Loss Claim
@@ -5,9 +11,13 @@
 **🎣 Alignment**
   * List Brought Forward Losses
 
+## 
+
 ## 16th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Retrieve a Loss Claim
+
+## 
 
 ## 12th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
