@@ -1,5 +1,5 @@
 ## 26th July 2019
-**🎣 Alignment - Create a Brought Forward Loss ** `v1.0` `Testable in Sandbox`
+**🎣 Alignment - Create a Brought Forward Loss** `v1.0` `Testable in Sandbox`
   * Increased minimum tax year to 2018-19, change is reflected in documentation.
 
 ## 
