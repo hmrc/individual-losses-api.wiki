@@ -2,6 +2,12 @@
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Amend a Loss Claim
 
+**🎣 Alignment - Amend a Brought Forward Loss** `v1.0` `Testable in Sandbox`
+  * Increased minimum tax year to 2018-19, change is reflected in the documentation.
+  * 'lastModified' is now surfaced in the response.
+  * Added new rule 'RULE_NO_CHANGE'.
+
+
 ## 26th July 2019
 **🎣 Alignment - Create a Brought Forward Loss** `v1.0` `Testable in Sandbox`
   * Increased minimum tax year to 2018-19, change is reflected in the documentation.
