@@ -1,3 +1,12 @@
+## 31st July 2019
+**🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
+  * List Loss Claims
+
+**🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
+ * Reword RULE_TYPE_OF_CLAIM_INVALID error message.
+ * Reword FORMAT_TAX_YEAR error documentation.
+ * Added new rule 'RULE_PERIOD_NOT_ENDED'.
+
 ## 30th July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * Amend a Loss Claim
