@@ -1,3 +1,13 @@
+## 15th August 2019
+**📦 Internal updates to:**
+* All endpoints.
+
+**🎣 Alignment - all endpoints ** `v1.0` `Testable in Sandbox`
+ * Reword MATCHING_RESOURCE_NOT_FOUND error documentation 
+
+**🎣 Alignment - Delete a Brought Forward Loss** `v1.0` `Testable in Sandbox`
+ * Reword RULE_DELETE_AFTER_CRYSTALLISATION error documentation for Delete
+
 ## 31st July 2019
 **🎉 Released 1 endpoint to Sandbox** `v1.0` `Testable in Sandbox`
   * List Loss Claims
