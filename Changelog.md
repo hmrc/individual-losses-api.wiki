@@ -1,3 +1,7 @@
+## 19th September 2019
+**🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
+ * Error RULE_NO_ACTIVE_ACCOUNTING_PERIOD changed to RULE_ NO_ACCOUNTING_PERIOD
+
 ## 15th August 2019
 **📦 Internal updates to:**
 * All endpoints.
