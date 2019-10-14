@@ -10,7 +10,7 @@
 **📦 Internal updates to:**
 * All endpoints.
 
-**🎣 Alignment - all endpoints ** `v1.0` `Testable in Sandbox`
+**🎣 Alignment - all endpoints** `v1.0` `Testable in Sandbox`
  * Reword MATCHING_RESOURCE_NOT_FOUND error documentation 
 
 **🎣 Alignment - Delete a Brought Forward Loss** `v1.0` `Testable in Sandbox`
