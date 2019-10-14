@@ -1,3 +1,7 @@
+## 14th October 2019
+**📦Updates to all endpoints** `v1.0` `Documentation and Testable in Sandbox`
+ * Implemented HATEOAS links on responses from all endpoints (except Delete) for Brought Forward Losses and Loss Claims
+
 ## 19th September 2019
 **🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
  * Error RULE_NO_ACTIVE_ACCOUNTING_PERIOD changed to RULE_ NO_ACCOUNTING_PERIOD
