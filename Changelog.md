@@ -1,3 +1,8 @@
+## 16th October 2019
+**📦 Internal updates to:**
+* Create, Delete, Amend Brought Forward Loss: add auditing 
+* Create, Delete, Amend Loss Claim: add auditing 
+
 ## 14th October 2019
 **📦Updates to all endpoints** `v1.0` `Documentation and Testable in Sandbox`
  * Implemented HATEOAS links on responses from all endpoints (except Delete) for Brought Forward Losses and Loss Claims
