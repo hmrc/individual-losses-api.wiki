@@ -1,3 +1,7 @@
+## 24th October 2019
+**🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
+ * Error RULE_TYPE_OF_CLAIM_INVALID used when `carry-forward` claims are made against `uk-property-non-fhl` losses
+
 ## 16th October 2019
 **📦 Internal updates to:**
 * Create, Delete, Amend Brought Forward Loss: add auditing 
