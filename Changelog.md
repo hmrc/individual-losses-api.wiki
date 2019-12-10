@@ -1,6 +1,11 @@
 ## 10th October 2019
-**:wrench: Modified RULE_TAX_YEAR error** `v1.0` `Testable in Sandbox`
+**:wrench: Modified RULE_TAX_YEAR error ** `v1.0` `Testable in Sandbox`
  * Error RULE_TAX_YEAR_EXCEEDED updated to RULE_TAX_YEAR_INVALID to better explain the scenario
+ * Affected endpoints:
+   * List Brought Forward Loss
+   * Create Brought Forward Loss
+   * List Loss Claims
+   * Create Loss Claims
 
 ## 24th October 2019
 **🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
