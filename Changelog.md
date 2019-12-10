@@ -1,3 +1,7 @@
+## 10th October 2019
+**:wrench: Modified RULE_TAX_YEAR error** `v1.0` `Testable in Sandbox`
+ * Error RULE_TAX_YEAR_EXCEEDED updated to RULE_TAX_YEAR_INVALID to better explain the scenario
+
 ## 24th October 2019
 **🎣 Alignment - Create a Loss Claim** `v1.0` `Testable in Sandbox`
  * Error RULE_TYPE_OF_CLAIM_INVALID used when `carry-forward` claims are made against `uk-property-non-fhl` losses
