@@ -1,5 +1,5 @@
 ## 16th December 2019
-**🎉 Released v1.0 to Live** `v1.0` `Testable in Sandbox` `Deployed to Live`
+**🎉 Released v1.0 to Live** `v1.0` `Deployed to Live`
 
 ## 10th October 2019
 **:wrench: Modified RULE_TAX_YEAR error** `v1.0` `Testable in Sandbox`
