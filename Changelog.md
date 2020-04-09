@@ -1,3 +1,9 @@
+## 9th April 2020
+**:wrench: Modified List Loss Claims Endpoint** `v1.0` `Testable in Sandbox`
+ * Added new Query Parameter claimType
+ * Added new Error FORMAT_CLAIM_TYPE
+ * Added new Field sequence to Response
+
 ## 16th December 2019
 **🎉 Released v1.0 to Production** `v1.0` `Deployed to Production`
 
