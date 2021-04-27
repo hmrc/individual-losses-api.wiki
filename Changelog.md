@@ -1,3 +1,7 @@
+## 19th April 2021
+🎉 **v2.0 endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/2.0)
+<br>Includes support for foreign property
+
 ## 9th April 2020
 **:wrench: Modified List Loss Claims Endpoint** `v1.0` `Testable in Sandbox`
  * Added new Query Parameter claimType
