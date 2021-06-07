@@ -1,3 +1,7 @@
+## 7th June 2021
+
+🔧 Dependency updates & Play 28 migration - No functional changes.
+
 ## 19th April 2021
 🎉 **v2.0 endpoints released into Production** - [v2.0 Documentation](https://developer.service.hmrc.gov.uk/api-documentation/docs/api/service/individual-losses-api/2.0)
 <br>Includes support for foreign property
