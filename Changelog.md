@@ -1,4 +1,4 @@
-## 21 June 2021
+## 21st June 2021
 **:wrench: Adjusted Documentation for Endpoints**
   * Removed duplication of Regex in **businessId** field description
 
