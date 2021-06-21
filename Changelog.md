@@ -1,3 +1,7 @@
+## 21 June 2021
+**:wrench: Adjusted Documentation for Endpoints**
+  * Removed duplication of Regex in **businessId** field description
+
 ## 7th June 2021
 
 🔧 Dependency updates & Play 28 migration - No functional changes.
